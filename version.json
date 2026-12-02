@@ -1,14 +1,14 @@
 {
-  "version_code": 4,
-  "version_name": "1.1.1",
-  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4.apk",
+  "version_code": 5,
+  "version_name": "1.1.2",
+  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5.apk",
   "abi_apk_urls": {
-    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4-armeabi-v7a.apk",
-    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4-x86_64.apk"
+    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5-armeabi-v7a.apk",
+    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5-x86_64.apk"
   },
-  "file_size": 70917059,
-  "release_notes": "Pembaruan Echo v1.1.1 (Build 4):\n• Perbaikan mesin WebView EJS agar BotGuard/PoToken tetap aktif di semua lagu tanpa error 403/502 saat ganti lagu atau geser slider\n• Perbaikan tampilan slider & MiniPlayer saat durasi lagu belum termuat agar tidak mentok ke kanan\n• Pembacaan durasi otomatis dari hasil pencarian dan pembaruan ulang token sebelum fallback",
+  "file_size": 71147323,
+  "release_notes": "Pembaruan Echo v1.1.2 (Build 5):\n• Cover lagu & video kini tampil tajam dalam resolusi HD (16:9 penuh untuk video musik)\n• Pembaruan media player notifikasi & layar kunci Android ala Spotify dengan izin notifikasi otomatis, ikon monokrom, dan tombol Favorit ❤️\n• Fitur baru Statistik Mendengarkan & Echo Recap (Top Lagu, Top Artis, Jam Aktif 24 jam, Rasio Lagu/Video, & Streak Harian)",
   "is_mandatory": false,
-  "published_at": "2026-12-02T13:23:00Z"
+  "published_at": "2026-12-02T16:37:00Z"
 }
