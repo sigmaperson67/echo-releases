@@ -1,14 +1,14 @@
 {
-    "version_code":  3,
-    "version_name":  "1.1.0",
-    "apk_url":  "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.0-build3/echo-v1.1.0-build3.apk",
-    "abi_apk_urls":  {
-                         "arm64-v8a":  "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.0-build3/echo-v1.1.0-build3-arm64-v8a.apk",
-                         "armeabi-v7a":  "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.0-build3/echo-v1.1.0-build3-armeabi-v7a.apk",
-                         "x86_64":  "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.0-build3/echo-v1.1.0-build3-x86_64.apk"
-                     },
-    "file_size":  70917059,
-    "release_notes":  "Pembaruan Echo v1.1.0 (Build 3):\n• Perbaikan mesin streaming \u0026 BotGuard agar seek slider durasi lagu lancar tanpa macet HTTP 403/502\n• Prioritas format M4A seek-friendly \u0026 optimasi responsivitas antarmuka\n• Pembaruan sistem cek \u0026 pasang pembaruan OTA langsung dari aplikasi\n• Penyederhanaan navigasi aplikasi",
-    "is_mandatory":  false,
-    "published_at":  "2026-12-02T12:12:00Z"
+  "version_code": 4,
+  "version_name": "1.1.1",
+  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4.apk",
+  "abi_apk_urls": {
+    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4-armeabi-v7a.apk",
+    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.1-build4/echo-v1.1.1-build4-x86_64.apk"
+  },
+  "file_size": 70917059,
+  "release_notes": "Pembaruan Echo v1.1.1 (Build 4):\n• Perbaikan mesin WebView EJS agar BotGuard/PoToken tetap aktif di semua lagu tanpa error 403/502 saat ganti lagu atau geser slider\n• Perbaikan tampilan slider & MiniPlayer saat durasi lagu belum termuat agar tidak mentok ke kanan\n• Pembacaan durasi otomatis dari hasil pencarian dan pembaruan ulang token sebelum fallback",
+  "is_mandatory": false,
+  "published_at": "2026-12-02T13:23:00Z"
 }
