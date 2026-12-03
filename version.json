@@ -1,14 +1,14 @@
 {
-  "version_code": 5,
-  "version_name": "1.1.2",
-  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5.apk",
+  "version_code": 6,
+  "version_name": "1.1.3",
+  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.3-build6/echo-v1.1.3-build6.apk",
   "abi_apk_urls": {
-    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5-armeabi-v7a.apk",
-    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.2-build5/echo-v1.1.2-build5-x86_64.apk"
+    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.3-build6/echo-v1.1.3-build6-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.3-build6/echo-v1.1.3-build6-armeabi-v7a.apk",
+    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.3-build6/echo-v1.1.3-build6-x86_64.apk"
   },
-  "file_size": 71147323,
-  "release_notes": "Pembaruan Echo v1.1.2 (Build 5):\n• Cover lagu & video kini tampil tajam dalam resolusi HD (16:9 penuh untuk video musik)\n• Pembaruan media player notifikasi & layar kunci Android ala Spotify dengan izin notifikasi otomatis, ikon monokrom, dan tombol Favorit ❤️\n• Fitur baru Statistik Mendengarkan & Echo Recap (Top Lagu, Top Artis, Jam Aktif 24 jam, Rasio Lagu/Video, & Streak Harian)",
+  "file_size": 71170104,
+  "release_notes": "Pembaruan Echo v1.1.3 (Build 6):\n• Perbaikan kontrol media player di notifikasi & layar kunci agar tidak hilang di build rilis (menjaga ikon AudioService & tombol favorit dari resource shrinking R8)\n• Menampilkan status izin notifikasi langsung di Pengaturan -> Kontrol Media di Notifikasi",
   "is_mandatory": false,
-  "published_at": "2026-12-02T16:37:00Z"
+  "published_at": "2026-12-03T07:55:00Z"
 }
