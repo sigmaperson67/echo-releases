@@ -1,14 +1,14 @@
 {
-  "version_code": 8,
-  "version_name": "1.1.5",
-  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.5-build8/echo-v1.1.5-build8.apk",
+  "version_code": 9,
+  "version_name": "1.1.6",
+  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9.apk",
   "abi_apk_urls": {
-    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.5-build8/echo-v1.1.5-build8-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.5-build8/echo-v1.1.5-build8-armeabi-v7a.apk",
-    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.5-build8/echo-v1.1.5-build8-x86_64.apk"
+    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9-armeabi-v7a.apk",
+    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9-x86_64.apk"
   },
   "file_size": 71180756,
-  "release_notes": "Pembaruan Echo v1.1.5 (Build 8):\n• Upgrade solver YouTube EJS ke 0.9.0 agar pemutar WEB_REMIX langsung berhasil memproses skrip player terbaru YouTube (player_es6_tcl) tanpa gagal berulang di WebView\n• Jeda otomatis WebView BotGuard saat idle & lewati retry ganda ketika solver gagal agar ganti lagu jauh lebih instan dan hemat CPU/RAM\n• Putuskan unduhan chunk audio lama seketika saat slider durasi digeser (seek cancel)\n• Isolasi PlayerPage dari rebuild latar belakang dan sesuaikan resolusi cover daftar lagu (240px) agar scrolling & player jauh lebih mulus",
+  "release_notes": "Pembaruan Echo v1.1.6 (Build 9):\n• Perbaiki syntax error wrapper JS EJS 0.9.0 (wrapModules) agar pemutar WEB_REMIX + PoToken benar-benar aktif dan tidak jatuh ke klien ANDROID yang terblokir HTTP 403 setelah ~1 menit\n• Versikan cache preproc WebView EJS (yt_ejs_090_cache) dengan auto-invalidation agar sisa cache 0.8.0 tidak meracuni versi baru\n• Perkuat pemulihan EchoAudioHandler saat stream terputus/selesai prematur di atas 1 menit serta percepat timeout deteksi macet stream HTTP",
   "is_mandatory": false,
-  "published_at": "2026-12-09T12:18:00Z"
+  "published_at": "2026-12-09T13:17:00Z"
 }
