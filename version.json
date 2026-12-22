@@ -1,14 +1,14 @@
 {
-  "version_code": 9,
-  "version_name": "1.1.6",
-  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9.apk",
+  "version_code": 10,
+  "version_name": "1.2.0",
+  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10.apk",
   "abi_apk_urls": {
-    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9-armeabi-v7a.apk",
-    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.1.6-build9/echo-v1.1.6-build9-x86_64.apk"
+    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10-armeabi-v7a.apk",
+    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10-x86_64.apk"
   },
-  "file_size": 71180756,
-  "release_notes": "Pembaruan Echo v1.1.6 (Build 9):\n• Perbaiki syntax error wrapper JS EJS 0.9.0 (wrapModules) agar pemutar WEB_REMIX + PoToken benar-benar aktif dan tidak jatuh ke klien ANDROID yang terblokir HTTP 403 setelah ~1 menit\n• Versikan cache preproc WebView EJS (yt_ejs_090_cache) dengan auto-invalidation agar sisa cache 0.8.0 tidak meracuni versi baru\n• Perkuat pemulihan EchoAudioHandler saat stream terputus/selesai prematur di atas 1 menit serta percepat timeout deteksi macet stream HTTP",
+  "file_size": 71920799,
+  "release_notes": "Pembaruan Besar Echo v1.2.0 (Build 10) — Apple Music × Liquid Glass:\n• Sistem Liquid Glass Impeller 1:1 (refraksi lensa, chromatic dispersion & kilau tepi 45°) dengan opsi kualitas Penuh / Hemat / Nonaktif di Pengaturan\n• Floating Liquid Glass Dock (kapsul 3-tab Beranda/Jelajah/Koleksi berspring + orb Cari terpisah + Mini-Player kaca melayang) yang otomatis menyusut jadi 1 baris saat di-scroll\n• Full Player baru dengan 4-node Oklab Mesh Shader dinamis dari warna cover, skala animasi cover saat play/pause, scrubber tipis kapsul dengan sisa waktu negatif, dan bar volume\n• Lirik Imersif ber-sync per kata/suku kata (lrc.red TTML + fallback LRCLIB), indikator interlude 3 titik, dukungan duet & vokal latar\n• Halaman Artis Full-Bleed dengan efek hero smootherStep, tombol kaca atas, cluster 3 tombol (Shuffle/Play/Favorit), kartu Rilisan Terbaru, dan Top Songs pager horizontal 4 baris",
   "is_mandatory": false,
-  "published_at": "2026-12-09T13:17:00Z"
+  "published_at": "2026-12-22T11:43:35Z"
 }
