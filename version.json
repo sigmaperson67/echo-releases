@@ -1,14 +1,14 @@
 {
-  "version_code": 10,
-  "version_name": "1.2.0",
-  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10.apk",
+  "version_code": 11,
+  "version_name": "1.3.0",
+  "apk_url": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.3.0-build11/echo-v1.3.0-build11.apk",
   "abi_apk_urls": {
-    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10-armeabi-v7a.apk",
-    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.2.0-build10/echo-v1.2.0-build10-x86_64.apk"
+    "arm64-v8a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.3.0-build11/echo-v1.3.0-build11-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.3.0-build11/echo-v1.3.0-build11-armeabi-v7a.apk",
+    "x86_64": "https://github.com/sigmaperson67/echo-releases/releases/download/v1.3.0-build11/echo-v1.3.0-build11-x86_64.apk"
   },
-  "file_size": 71920799,
-  "release_notes": "Pembaruan Besar Echo v1.2.0 (Build 10) — Apple Music × Liquid Glass:\n• Sistem Liquid Glass Impeller 1:1 (refraksi lensa, chromatic dispersion & kilau tepi 45°) dengan opsi kualitas Penuh / Hemat / Nonaktif di Pengaturan\n• Floating Liquid Glass Dock (kapsul 3-tab Beranda/Jelajah/Koleksi berspring + orb Cari terpisah + Mini-Player kaca melayang) yang otomatis menyusut jadi 1 baris saat di-scroll\n• Full Player baru dengan 4-node Oklab Mesh Shader dinamis dari warna cover, skala animasi cover saat play/pause, scrubber tipis kapsul dengan sisa waktu negatif, dan bar volume\n• Lirik Imersif ber-sync per kata/suku kata (lrc.red TTML + fallback LRCLIB), indikator interlude 3 titik, dukungan duet & vokal latar\n• Halaman Artis Full-Bleed dengan efek hero smootherStep, tombol kaca atas, cluster 3 tombol (Shuffle/Play/Favorit), kartu Rilisan Terbaru, dan Top Songs pager horizontal 4 baris",
+  "file_size": 72002795,
+  "release_notes": "Pembaruan Besar Echo v1.3.0 (Build 11) — Liquid Glass di Seluruh Aplikasi:\n• Semua halaman kini satu tema Apple Music × Liquid Glass: Beranda, Jelajah, Cari, Koleksi, Statistik, Pengaturan, Unduhan, Equalizer, dan Akun\n• Aksen baru Apple Music Crimson menggantikan warna teal/hijau lama, lengkap untuk tema Gelap, Terang, dan Hitam AMOLED\n• Top bar kaca melayang, kapsul pencarian Liquid Glass, kartu mood duotone, dan rak Lanjut Dengarkan 4 baris yang bisa digeser\n• Koleksi: urutkan playlist (Terbaru / A–Z / Terbanyak) dan ganti tampilan grid atau daftar\n• Menu lagu, playlist, timer tidur, dialog, dan sheet pembaruan kini berbahan kaca; halaman rilisan bergaya Apple Music dengan tombol Putar dan Acak",
   "is_mandatory": false,
-  "published_at": "2026-12-22T11:43:35Z"
+  "published_at": "2026-12-22T17:42:54Z"
 }
